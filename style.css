@@ -1,0 +1,93 @@
+.container{
+    margin: 200px auto;
+    width:90%;
+    height: auto;
+    display: flex;
+ justify-content: flex-start; /* align left */
+  align-items: flex-start;     /* align tops */
+background-color:white;
+box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+padding: 10px;}
+  
+.container-left{
+    width: 45%;
+    height: 100%;
+  
+}
+.img1{
+    width: 150px;
+}
+.img1:hover{
+    cursor: pointer;
+    border: 2px solid black;
+    border-radius: 5px;
+    transition: 0.1s;
+}
+
+.container-right{
+    width: 50%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+     margin-left:35px;
+}
+.container-left-down{
+    width: 60%;
+    margin: 0px auto;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;       /* stack columns vertically */
+    margin: 50px auto;            /* smaller top/bottom margin */
+    padding: 10px;
+    gap: 20px;                    /* space between sections */
+  }
+
+  .container-left,
+  .container-right {
+    width: 100%;                  /* full width */
+    margin-left: 0;               /* remove desktop offset */
+  }
+
+  .container-left img {
+    max-width: 100%;              /* main image scales */
+    height: auto;
+  }
+
+  .container-left-down {
+    justify-content: flex-start;  /* align thumbnails left */
+    flex-wrap: wrap;              /* allow thumbnails to wrap */
+    gap: 10px;
+    width: 100%;
+  }
+
+  .container-left-down img {
+    width: 80px;                  /* smaller thumbnails on mobile */
+    height: auto;
+  }
+
+  .container-right h1 {
+    font-size: 1.5rem;            /* scale down title */
+    width: 100%;                  /* full width text */
+  }
+
+  .container-right p,
+  .container-right hr {
+    width: 100%;                  /* full width text and line */
+  }
+
+  .container-right button {
+    width: 100%;                  /* button full width */
+    font-size: 18px;              /* slightly smaller text */
+    padding: 12px 0;
+  }
+}
